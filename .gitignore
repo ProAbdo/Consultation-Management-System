@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Django static/media
+backend/staticfiles/
+backend/media/
+
+# Environment files
+backend/.env
+frontend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE/OS
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+.DS_Store
